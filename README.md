@@ -26,13 +26,11 @@ The data is versioned with DVC and stored on Supabase (S3). To get it:
 
 ## How to run
 ```
-python src/data_process.py
-python src/split.py
-python src/train.py
-python src/eval.py
+dvc repro
 ```
 All settings are in `params.yaml`.
 
 ## Data versions (DVC)
 - V1: `corr_threshold` 0.5 (11 features)
 - V2: `corr_threshold` 0.6 (6 features)
+
